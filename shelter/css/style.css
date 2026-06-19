@@ -1,0 +1,43 @@
+:root {
+  --color-primary: #f1cdb3;
+  --color-primary-light: #fddcc4;
+
+  --color-light-s: #fafafa;
+  --color-light-l: #f6f6f6;
+  --color-light-xl: #ffffff;
+
+  --color-dark-s: #cdcdcd;
+  --color-dark-m: #b2b2b2;
+  --color-dark-l: #545454;
+  --color-dark-xl: #4c4c4c;
+  --color-dark-2xl: #444444;
+  --color-dark-3xl: #292929;
+}
+
+
+.container{
+    max-width: 80rem;
+    margin: 0 auto;
+}
+
+.btn{
+    padding: 0.9375rem 2.8125rem;
+    border-radius: 6.25rem;
+    box-shadow: 0 0.25rem 0.25rem rgba(0, 0, 0, 0.25);
+     color: var(--color-dark-3xl);
+    transition: background-color .5s ease;
+    cursor: pointer;
+    border: 2px solid var(--color-primary);
+}
+
+.btn--secondary{
+    background-color: transparent;
+}
+
+.btn--primary{
+    background-color: var(--color-primary);
+}
+
+.btn--primary:hover{
+    background-color: var(--color-primary-light);
+}
