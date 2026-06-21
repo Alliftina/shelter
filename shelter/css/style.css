@@ -29,27 +29,53 @@
 .btn {
     padding: 15px 45px;
     border-radius: 100px;
-    box-shadow: 0 0.25rem 0.25rem rgba(0, 0, 0, 0.25);
     color: var(--color-dark-3xl);
     transition: background-color .5s ease;
     cursor: pointer;
-    align-self: flex-start;
+    max-width: max-content;
     font-size: 17px;
+    transition: all 0.3s easy;
     font-family: Georgia, Arial, sans-serif;
     line-height: 130%;
-    letter-spacing: 6%;
+    letter-spacing: 0.06em;
 }
 
 .btn--secondary {
     background-color: transparent;
+    border: 2px solid var(--color-primary);
+
 }
 
 .btn--primary {
     background-color: var(--color-primary);
+    box-shadow: none;
 }
 
+.btn--secondary:hover,
 .btn--primary:hover {
     background-color: var(--color-primary-light);
+}
+
+h1,h2,h3,h4,h5{
+   font-weight: 400;
+    font-family: Georgia, Arial, sans-serif;
+    color: var(--color-dark-xl);
+    letter-spacing: 0.06em;
+}
+
+h3 {
+    font-size: 35px;
+    line-height: 130%;
+}
+
+h4 {
+    font-size: 20px;
+    line-height: 114.99999999999999%;
+}
+
+h5{
+font-size: 15px;
+   line-height: 110%;
 }
 
 /* Header */
@@ -162,4 +188,212 @@
 .hero__text {
     font-size: 15px;
     line-height: 160%;
+}
+
+/* ABOUT */
+
+
+.about {
+    padding-block: 80px 100px;
+}
+
+.about__container {
+    padding-inline: 175px;
+    display: flex;
+    gap: 120px;
+}
+
+.about__content {
+    padding-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+
+.about__description {
+    font-size: 15px;
+    line-height: 160%;
+}
+
+/* FRIENDS */
+
+.friends {
+    padding-block: 80px 100px;
+    background-color: var(--color-light-l);
+}
+
+.friends__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 59px;
+}
+
+.friends__slider {
+    display: flex;
+    align-items: center;
+    gap: 53px;
+}
+
+.friends__btn {
+    flex-shrink: 0;
+
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: 2px solid var(--color-primary);
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.friends__btn:hover {
+    background-color: var(--color-primary-light);
+}
+
+.friends__btn::before {
+    content: "";
+    width: 14px;
+    height: 6px;
+
+    background-image: url("../assets/icons/arrow.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.friends__btn--next::before {
+    transform: rotate(180deg);
+}
+
+.friends__title {
+    text-align: center;
+}
+
+.friends__list {
+    display: flex;
+    gap: 90px;
+}
+
+.card {
+    width: 270px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    background-color: var(--color-light-s);
+    border-radius: 9px;
+    padding-bottom: 30px;
+}
+
+.card__image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.card__title {
+    font-size: 20px;
+    letter-spacing: 0.06em;
+    font-family: Georgia, Arial, sans-serif;
+    line-height: 100%;
+}
+
+/* HELP */
+.help {
+    padding-block: 80px 100px;
+}
+
+.help__container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.help__title {
+    color: var(--color-dark-l);
+    text-align: center;
+}
+
+.help__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.help__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    column-gap: 120px;
+    row-gap: 55px;
+
+}
+
+.help__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.help__item-title {
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* donation */
+
+.donation {
+    padding-block: 80px 100px;
+    background-color: var(--color-light-l);
+}
+
+.donation__container {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.donation__content {
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.donation__image{
+    padding-block: 10px;
+}
+
+.donation__title{
+    color: var(--color-dark-l);
+}
+
+.donation__card{
+    background-color: var(--color-primary);
+    border-radius: 9px;
+    padding: 10px 15px;
+    display: flex;
+    gap: 15px;
+    width: max-content;
+}
+
+.donation__legal{
+    font-size: 12px;
+    line-height: 18px;
+    font-style: italic;
+    color: var(--color-dark-m);
 }
