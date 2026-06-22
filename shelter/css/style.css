@@ -1,6 +1,18 @@
 :root {
+
+    --font-h2: 2.75rem;
+    --font-h3: 2.1875rem;
+    --font-h3-mobile: 1.5625rem;
+    --font-h4: 1.25rem;
+    --font-h5: 0.9375rem;
+
+    --font-p-l: 0.9375rem;
+    --font-p-s: 0.75rem;
+
+    --font-logo-title: 2rem;
+    --font-logo-subtitle: 0.8125rem;
+
     --color-primary: #f1cdb3;
-    justify-content: space-between;
     --color-primary-light: #fddcc4;
 
     --color-light-s: #fafafa;
@@ -22,21 +34,21 @@
 
 
 .container {
-    width: 75rem;
+    max-width: 75rem;
+    width: 100%;
     margin: 0 auto;
 }
 
 .btn {
-    padding: 15px 45px;
-    border-radius: 100px;
+    padding: 0.9375rem 2.8125rem;
+    border-radius: 6.25rem;
     color: var(--color-dark-3xl);
-    transition: background-color .5s ease;
     cursor: pointer;
     max-width: max-content;
     font-size: 17px;
-    transition: all 0.3s ease;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
     font-family: Georgia, Arial, sans-serif;
-    line-height: 130%;
+    line-height: 1.3;
     letter-spacing: 0.06em;
 }
 
@@ -68,18 +80,18 @@ h5 {
 }
 
 h3 {
-    font-size: 35px;
-    line-height: 130%;
+    font-size: var(--font-h3);
+    line-height: 1.3;
 }
 
 h4 {
-    font-size: 20px;
-    line-height: 114.99999999999999%;
+    font-size: var(--font-h4);
+    line-height: 1.15;
 }
 
 h5 {
-    font-size: 15px;
-    line-height: 110%;
+    font-size: var(--font-h5);
+    line-height: 1.1;
 }
 
 /* Header */
@@ -95,9 +107,7 @@ h5 {
 .header__container {
     display: flex;
     align-items: center;
-    gap: 572px;
-    padding-top: 1.875rem;
-    padding-bottom: 20px;
+    justify-content: space-between;
 }
 
 .header__container--light {
@@ -111,11 +121,8 @@ h5 {
 }
 
 .logo__title {
-     font-family: Georgia, Arial, sans-serif;
-    font-size: 2rem;
-    letter-spacing: 0.06em;
-    line-height: 110%;
-    font-weight: 400;
+    font-size: var(--font-logo-title);
+    line-height: 1.1;
     color: var(--color-dark-l);
 }
 
@@ -124,8 +131,7 @@ h5 {
 }
 
 .logo__subtitle {
-   font-family: Arial, sans-serif;
-    font-size: 0.8125rem;
+    font-size: var(--font-logo-subtitle);
     font-weight: 400;
     line-height: 1;
     letter-spacing: 0.08125rem;
@@ -139,13 +145,12 @@ h5 {
 
 .nav__list {
     display: flex;
-    gap: 35px;
+    gap: 2.1875rem;
 }
 
 .nav__link {
     position: relative;
     display: inline-block;
-    font-family: Arial, sans-serif;
     font-size: 0.9375rem;
     line-height: 1.6;
     color: var(--color-dark-s);
@@ -186,7 +191,7 @@ h5 {
 }
 
 .hero__content {
-        padding-top: 163.5px;
+    padding-top: 163.5px;
     display: flex;
     flex-direction: column;
     max-width: 460px;
@@ -195,15 +200,15 @@ h5 {
 }
 
 .hero__title {
-    font-size: 44px;
-     line-height: 130%;
+    font-size: var(--font-h2);
+    line-height: 1.3;
     color: var(--color-light-xl);
     letter-spacing: 0
 }
 
 .hero__text {
-    font-size: 15px;
-    line-height: 160%;
+    font-size: var(--font-h5);
+    line-height: 1.6;
 }
 
 /* ABOUT */
@@ -229,8 +234,8 @@ h5 {
 
 
 .about__description {
-    font-size: 15px;
-    line-height: 160%;
+    font-size: var(--font-p-l);
+    line-height: 1.6;
 }
 
 /* FRIENDS */
@@ -318,10 +323,10 @@ h5 {
 }
 
 .card__title {
-    font-size: 20px;
+    font-size: var(--font-h4);
     letter-spacing: 0.06em;
     font-family: Georgia, Arial, sans-serif;
-    line-height: 100%;
+    line-height: 1;
 }
 
 /* HELP */
@@ -338,13 +343,6 @@ h5 {
 .help__title {
     color: var(--color-dark-l);
     text-align: center;
-}
-
-.help__item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 30px;
 }
 
 .help__list {
@@ -408,7 +406,7 @@ h5 {
 }
 
 .donation__legal {
-    font-size: 12px;
+    font-size: var(--font-p-s);
     line-height: 18px;
     font-style: italic;
     color: var(--color-dark-m);
@@ -462,8 +460,8 @@ h5 {
 
     color: var(--color-primary);
     font-family: Georgia, serif;
-    font-size: 20px;
-    line-height: 115%;
+    font-size: var(--font-h4);
+    line-height: 1.15;
     letter-spacing: 0.06em;
 }
 
@@ -505,9 +503,6 @@ h5 {
     padding-block: 15px;
 }
 
-.pagination {
-    text-align: center;
-}
 
 .pagination {
     display: flex;
@@ -530,8 +525,8 @@ h5 {
     background-color: transparent;
 
     font-family: Georgia, serif;
-    font-size: 20px;
-    line-height: 115%;
+    font-size: var(--font-h4);
+    line-height: 1.15;
     letter-spacing: 0.06em;
     color: var(--color-dark-3xl);
 
@@ -558,4 +553,330 @@ h5 {
 
 .pagination__btn:disabled {
     pointer-events: none;
+}
+
+@media (max-width: 998px) {
+    .container {
+        max-width: 708px;
+    }
+
+    .header__container {
+        padding-block: 30px 60px;
+    }
+
+    /* HERO */
+    .hero__container {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 0;
+    }
+
+    .hero__content {
+        padding-top: 0;
+        max-width: 460px;
+    }
+
+    .hero__content .btn {
+        align-self: center;
+    }
+
+    .hero__image {
+        width: 569px;
+        align-self: flex-end;
+        margin-top: 100px;
+    }
+
+    /* ABOUT */
+    .about__container {
+        flex-direction: column-reverse;
+        align-items: center;
+        padding-inline: 0;
+        gap: 80px;
+    }
+
+    .about__content {
+        max-width: 430px;
+        padding-top: 0;
+    }
+
+    /* FRIENDS */
+    .friends__slider {
+        gap: 12px;
+    }
+
+    .friends__list {
+        gap: 40px;
+    }
+
+    .friends__list .card:nth-child(3) {
+        display: none;
+    }
+
+    /* HELP */
+    .help__list {
+        display: grid;
+        grid-template-columns: repeat(3, 170px);
+        justify-content: center;
+        column-gap: 60px;
+        row-gap: 55px;
+    }
+
+    /* DONATION */
+    .donation__container {
+        flex-direction: column-reverse;
+        gap: 50px;
+    }
+
+    .donation__image {
+        padding-block: 0;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding-top: 30px;
+    }
+
+    .footer__container {
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 60px;
+        row-gap: 65px;
+    }
+
+    .footer__contacts,
+    .footer__locations {
+        padding-top: 0;
+    }
+
+    /* PETS PAGE */
+    .pets__container {
+        gap: 30px;
+    }
+
+    .pets__list {
+        grid-template-columns: repeat(2, 270px);
+        justify-content: center;
+        gap: 30px 40px;
+        padding-block: 0 10px;
+    }
+
+    .pets__list .card:nth-child(n + 7) {
+        display: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        max-width: 300px;
+    }
+
+    h3 {
+        font-size: var(--font-h3-mobile);
+        line-height: 1.3;
+        text-align: center;
+    }
+
+    /* HEADER */
+    .header__container {
+        padding-block: 30px 60px;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    /* HERO */
+    .hero__container {
+        padding-top: 30px;
+    }
+
+    .hero__content {
+        align-items: center;
+        text-align: center;
+        gap: 42px;
+    }
+
+    .hero__title {
+        font-size: var(--font-h3-mobile);
+        letter-spacing: 0.06em;
+    }
+
+    .hero__image {
+        width: 260px;
+        margin-top: 105px;
+    }
+
+    /* ABOUT */
+    .about {
+        padding-block: 42px;
+    }
+
+    .about__container {
+        gap: 42px;
+    }
+
+    .about__content {
+        max-width: 270px;
+        gap: 22px;
+    }
+
+    .about__description {
+        text-align: justify;
+    }
+
+    .about__image {
+        width: 260px;
+    }
+
+    /* FRIENDS */
+    .friends {
+        padding-block: 42px;
+    }
+
+    .friends__container {
+        gap: 42px;
+    }
+
+    .friends__slider {
+        display: grid;
+        grid-template-columns: repeat(2, 52px);
+        justify-content: center;
+        column-gap: 80px;
+        row-gap: 20px;
+    }
+
+    .friends__list {
+        grid-column: 1 / 3;
+        grid-row: 1;
+    }
+
+    .friends__list .card:nth-child(n + 2) {
+        display: none;
+    }
+
+    .friends__btn--prev {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .friends__btn--next {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    /* HELP */
+    .help {
+        padding-block: 42px;
+    }
+
+    .help__container {
+        gap: 42px;
+    }
+
+    .help__list {
+        grid-template-columns: repeat(2, 130px);
+        column-gap: 30px;
+        row-gap: 30px;
+        justify-content: start;
+    }
+
+    .help__item {
+        gap: 20px;
+    }
+
+    .help__item--icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .help__item-title {
+        font-size: 15px;
+        line-height: 1.1;
+    }
+
+    /* DONATION */
+    .donation {
+        padding-block: 42px;
+    }
+
+    .donation__container {
+        gap: 42px;
+    }
+
+    .donation__content {
+        max-width: 300px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .donation__subtitle {
+        letter-spacing: 0;
+    }
+
+    .donation__card {
+        font-size: 15px;
+        line-height: 1.1;
+    }
+
+    .donation__legal {
+        max-width: 280px;
+        text-align: justify;
+    }
+
+    .donation__image {
+        width: 260px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding-top: 30px;
+    }
+
+    .footer__container {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .footer__contacts,
+    .footer__locations {
+        width: 300px;
+        align-items: center;
+    }
+
+    .footer__locations {
+        align-items: flex-start;
+    }
+
+    .footer__locations .footer__title {
+        align-self: center;
+    }
+
+    .footer__image {
+        width: 260px;
+        height: auto;
+    }
+
+    /* PETS PAGE */
+    .pets {
+        padding-block: 42px;
+    }
+
+    .pets__container {
+        gap: 42px;
+    }
+
+    .pets__list {
+        grid-template-columns: 270px;
+        justify-content: center;
+        padding-block: 0;
+    }
+
+    .pets__list .card:nth-child(n + 4) {
+        display: none;
+    }
+
+    .pagination {
+        gap: 10px;
+    }
 }
